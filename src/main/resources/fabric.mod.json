@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_blocking_chunk_call_safety",
+  "version": "${version}",
+  "name": "PlainCraft Blocking Chunk Call Safety",
+  "description": "消除服务端 tick 上的阻塞式区块读取：Tide 潮汐方块扫描、Lithium 碰撞扫描、方块实体邻居通知。",
+  "authors": ["PlainCraft"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["local.plaincraftblockingchunksafety.BlockingChunkCallSafety"]
+  },
+  "mixins": ["plaincraft-blocking-chunk-call-safety.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
